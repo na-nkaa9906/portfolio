@@ -292,7 +292,7 @@ header ul li a:hover{
 }
 #works .thum img{
     max-height: 440px;
-    height: auto;
+    height: 100%;
     object-fit: contain;
 }
 #works a{
@@ -316,5 +316,10 @@ header ul li a:hover{
 @media screen and (max-width: 1050px) {
     #works{
     padding: 64px 0;
+    }
+}
+@media screen and (max-width: 550px) {
+    #works .thum img{
+        max-height: 150px;
     }
 }
