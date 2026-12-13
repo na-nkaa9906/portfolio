@@ -292,7 +292,7 @@ header ul li a:hover{
 }
 #works .thum img{
     max-height: 440px;
-    height: 100%;
+    height: auto;
     object-fit: contain;
 }
 #works a{
