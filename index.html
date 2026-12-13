@@ -1,0 +1,215 @@
+<html lang="ja"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Naho Nakamura Portfolio</title>
+    <link href="style.css" rel="stylesheet" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <header>
+        <div class="wrap">
+            <div class="flex">
+                <h1>Naho Nakamura / Portfolio</h1>
+                <ul>
+                    <li><a href="#home">HOME</a></li>
+                    <li><a href="#skill">SKILL</a></li>
+                    <li><a href="#about">ABOUT</a></li>
+                    <li><a href="#works">WORKS</a></li>
+                </ul>
+            </div>
+        </div>
+    </header>
+    <section id="home">
+        <div class="wrap">
+            <div class="flex">
+                <img src="mail.google.jpg">
+                <div class="textBox">
+                    <p class="ttl">Nakamura Naho Portfolio</p>
+                    <p class="detail">
+                        職業訓練校のサイ・テク・カレッジ普天間　webグラフィック実務科に入校し、グラフィックデザインおよびWeb制作について半年間学習し、資格を取得いたしました。<br>
+                        <br>
+                        前職では、エンターテインメント業界のクライアントを中心に、Webサイト運用・更新、キャンペーンLP制作、ディレクション、デザイン、コーディング、バナー制作まで幅広く担当しました。複数サイトを並行して運用し、品質管理やスケジュール管理を行いながら、サイトの継続的な運用・改善に携わりました。
+                    </p>
+                <div>
+            </div>
+        </div>
+    </section>
+    <section id="skill">
+        <div class="wrap">
+            <h2>SKILL & TOOLS</h2>
+            <ul class="delayScroll">
+                <li class="box"><img src="html.png"></li>
+                <li class="box"><img src="css.png"></li>
+                <li class="box"><img src="js.png"></li>
+                <li class="box"><img src="php.png"></li>
+                <li class="box"><img src="vscord.png"></li>
+                <li class="box"><img src="filezilla.png"></li>
+                <li class="box"><img src="wordpress.png"></li>
+                <li class="box"><img src="photoshop.png"></li>
+                <li class="box"><img src="illustrator.png"></li>
+                <li class="box"><img src="figma.png"></li>
+            </ul>
+            <p class="fade-in">
+                ＜スキル概要＞<br>
+                コーディング: HTML/CSS基礎、レスポンシブ対応、CSSアニメーション<br>
+                CMS: WordPress（構築：1回 / 運用：経験あり）<br>
+                言語: PHP（現在学習中）<br>
+                デザイン: Photoshop（バナー・Webサイトデザインの実務経験あり）、Illustrator（基本操作）、<br>Figma（デザイン確認・フィードバック用として基本操作）
+            </p>
+        </div>
+    </section>
+    <section id="about">
+        <div class="wrap">
+            <h2>ABOUT</h2>
+             <p class="fade-in">
+                2022年6月1日〜2022年11月31日<br>
+                職業訓練　サイ・テク・カレッジ普天間　webグラフィック実務科<br>
+                <span>
+                ・デザイン基礎学習<br>
+                ・WEBサイト制作基礎学習<br>
+                </span>
+                <br>
+                2022年12月～2026年7月<br>
+                バークレイグローバルコンサルティング&インターネット株式会社<br>
+                <span>
+                ・Photoshopを使用したWebデザイン・バナー制作<br>
+                ・エンターテインメント業界を中心とした、Webサイトの運用・更新・修正対応<br>
+                ・新規キャンペーンLPのデザイン・コーディング<br>
+                ・ディレクション業務（担当サイトの進行管理）<br>
+                </span>
+                <br>
+                ＜資格＞<br>
+                2022年7月　Illustratorクリエイター能力認定試験（エキスパート） 取得<br>
+                2022年8月　Photoshopクリエイター能力認定試験（エキスパート） 取得<br>
+                2022年10月　Webクリエイター能力認定試験（エキスパート） 取得
+            </p>
+        </div>
+    </section>
+    <section id="works">
+        <div class="wrap">
+            <h2>WORKS</h2>
+            <div class="flex fade-in">
+                <div class="thum">
+                    <a href="fan_template/index.html">
+                        <p class="ttl">アーティストファンクラブサイト</p>
+                        <div class="thumFlex">
+                            <div class="thumPc"><img src="thum_pc.jpg"></div>
+                            <div class="thumSp"><img src="thum_sp.jpg"></div>
+                        </div>
+                    </a>
+                    <p>
+                        制作時間：デザイン10h、コーディング16h<br>
+                        使用ツール：Photoshop、VSコード、Gemini<br>
+                        <br>
+                        素材はAI（Gemini）にてダミーのアーティスト画像を生成し、使用しています。
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  const header = document.querySelector('header'); // ヘッダー要素を指定
+  const links = document.querySelectorAll('a[href^="#"]');
+
+  links.forEach((link) => {
+    link.addEventListener('click', (e) => {
+      const href = link.getAttribute('href');
+
+      if (!href || href === '#') return;
+
+      const target = document.querySelector(href);
+      if (!target) return;
+
+      e.preventDefault();
+
+      const headerHeight = header ? header.offsetHeight : 0;
+      const targetPosition =
+        target.getBoundingClientRect().top + window.scrollY - headerHeight;
+
+      window.scrollTo({
+        top: Math.max(0, targetPosition),
+        behavior: 'smooth',
+      });
+
+      history.replaceState(null, '', href);
+    });
+  });
+});
+</script>
+<script>
+function delayScrollAnime() {
+  const time = 0.1;
+  document.querySelectorAll('.delayScroll').forEach(parent => {
+    const rect = parent.getBoundingClientRect();
+    const scroll = window.scrollY || window.pageYOffset;
+    const windowHeight = window.innerHeight;
+    const elemPos = rect.top + scroll;
+    const childs = parent.children;
+    let value = time;
+
+    const isNewsDetail =parent.closest('.newsDetail') !== null;
+
+    if (isNewsDetail) {
+      if (!parent.classList.contains("play")) {
+        parent.classList.add("play");
+        [...childs].forEach((child, i) => {
+          if (!child.classList.contains("fadeUp")) {
+            child.style.animationDelay = `${value}s`;
+            child.classList.add("fadeUp");
+            value += time;
+          }
+          if (i === childs.length - 1) parent.classList.remove("play");
+        });
+      }
+    } else if (scroll >= elemPos - (windowHeight * 0.9) && !parent.classList.contains("play")) {
+      parent.classList.add("play");
+      [...childs].forEach((child, i) => {
+        if (!child.classList.contains("fadeUp")) {
+          child.style.animationDelay = `${value}s`;
+          child.classList.add("fadeUp");
+          value += time;
+        }
+        if (i === childs.length - 1) parent.classList.remove("play");
+      });
+    }
+  });
+}
+
+window.addEventListener('scroll', delayScrollAnime);
+window.addEventListener('load', () => {
+  setTimeout(delayScrollAnime, 1000);
+});
+</script>
+<script>
+ const fadeIn = function() {
+  const target = document.getElementsByClassName('fade-in');
+  const position = Math.floor(window.innerHeight * 0.8);
+  let hasRemainingTargets = false;
+
+  for (let i = 0; i < target.length; i++) {
+    if (target[i].classList.contains('scroll-in')) {
+      continue; 
+    }
+
+    let offsetTop = Math.floor(target[i].getBoundingClientRect().top);
+    
+    if (offsetTop < position) {
+      target[i].classList.add('scroll-in');
+    } else {
+      hasRemainingTargets = true; 
+    }
+  }
+
+  if (!hasRemainingTargets) {
+    window.removeEventListener('scroll', fadeIn);
+  }
+};
+window.addEventListener('load', fadeIn);
+window.addEventListener('scroll', fadeIn, false);
+</script>
+</body>
+</html>
