@@ -313,6 +313,12 @@ header ul li a:hover{
     gap: 10px;
     margin-bottom: 16px;
 }
+#works .posterTtl{
+    padding: 80px 0 24px;
+}
+#works .posterImg{
+    width: 100%;
+}
 @media screen and (max-width: 1050px) {
     #works{
     padding: 64px 0;
@@ -321,5 +327,8 @@ header ul li a:hover{
 @media screen and (max-width: 550px) {
     #works .thum img{
         max-height: 150px;
+    }
+    #works .posterTtl{
+    padding: 56px 0 24px;
     }
 }
