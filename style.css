@@ -290,6 +290,9 @@ header ul li a:hover{
 #works{
     padding: 80px 0;
 }
+#works .webBox2{
+    margin-top: 80px;
+}
 #works .thum img{
     max-height: 440px;
     height: 100%;
@@ -319,9 +322,34 @@ header ul li a:hover{
 #works .posterImg{
     width: 100%;
 }
+#works .bnrBox{
+    padding: 100px 0 0;
+}
+#works .bnrBox .flex{
+    display: flex;
+    gap: 10px;
+    margin-bottom: 16px;
+}
+#works .bnrBox img{
+    object-fit: contain;
+    height: 250px;
+    width: auto;
+}
+#works .bnrBox p{
+    margin-bottom: 16px;
+}
 @media screen and (max-width: 1050px) {
     #works{
     padding: 64px 0;
+    }
+    #works .bnrBox .flex{
+        display: block;
+        margin: 0;
+    }
+    #works .bnrBox img{
+        height: auto;
+        width: 100%;
+        margin-bottom: 16px;
     }
 }
 @media screen and (max-width: 550px) {
@@ -330,5 +358,11 @@ header ul li a:hover{
     }
     #works .posterTtl{
     padding: 56px 0 24px;
+    }
+    #works .webBox2{
+        margin-top: 64px;
+    }
+    #works .bnrBox{
+        padding: 64px 0 0;
     }
 }
